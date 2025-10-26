@@ -1,0 +1,9 @@
+# Video files (too large for GitHub)
+*.MOV
+*.mov
+*.mp4
+*.avi
+
+# OS files
+.DS_Store
+Thumbs.db
